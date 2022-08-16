@@ -35,3 +35,4 @@
 * `/tpa <player>`
 * `/tpaccept`
 * `/tphere <player>`
+* `/settings`
