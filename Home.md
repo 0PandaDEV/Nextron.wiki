@@ -1,6 +1,6 @@
 # Commands
 
-### [] = Optional, <> = Erforderlich
+[] = Optional, <> = Erforderlich
 
 > Enderchest Commands
 * `/enderchest [player]`
