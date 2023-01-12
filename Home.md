@@ -1,30 +1,30 @@
-# Commands
+# Important: this wiki is OUTDATED, a new version is in work on the [website](https://essentialsp.tk/wiki/landing-page.html)
 
-[] = Optional, <> = Erforderlich
+[] = optional, <> = required
 
-> Enderchest Commands
+> Enderchest commands
 * `/enderchest [player]`
 * `/ec [player]`
 
-> Gamemode Commands
+> Gamemode commands
 * `/gamemode <mode> [player]`
 * `/gm <mode> [player]`
 
-> Home Commands
+> Home commands
 * `/home <home>`
 * `/sethome <name>`
 * `/delhome <home>`
 
-> Vanish Commands
+> Vanish commands
 * `/vanish [player]`
 * `/v [player]`
 
-> Warp Commands
+> Warp commands
 * `/warp <warp>`
 * `/setwarp <name>`
 * `/delwarp <warp>`
 
-> Sonstige Commands
+> Other commands
 * `/invsee <player>`
 * `/rank <add|remove|create|delete|modify>`
 * `/speed <1-10>`
