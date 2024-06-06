@@ -1,4 +1,4 @@
-# Important: this wiki is OUTDATED, a new version is in work on the [website](https://essentialsp.tk/wiki/landing-page.html)
+# Important: this wiki is OUTDATED, a new version is in work on the [website](https://nextron.pandadev.net/wiki/landing-page)
 
 [] = optional, <> = required
 
